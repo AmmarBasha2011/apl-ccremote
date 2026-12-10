@@ -1,20 +1,20 @@
 {
-  "name": "ccremote",
-  "package": "ccremote",
-  "version": "1.0.0",
-  "title": "مكتبة ccremote للغة APL",
-  "description": "مكتبة ccremote للغة APL. كلمات عربية للغة APL تلف حزمة ccremote.",
-  "entry": "ccremote_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "ccremote"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "ccremote"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-ccremote"
+ "name": "ccremote",
+ "package": "ccremote",
+ "version": "1.0.0",
+ "title": "مكتبة ccremote للغة APL",
+ "description": "إدارة جلسات Claude Code عبر Telegram بأسماء عربية: قراءة الإعدادات والتحقق من ملفها.",
+ "entry": "ccremote_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "ccremote"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "ccremote"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-ccremote"
 }
